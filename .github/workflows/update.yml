@@ -2,7 +2,7 @@ name: update-volume
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # هر روز ساعت ۰۸:۳۰ تهران
+    - cron: "30 4,8,14 * * *"   # ساعت ۸، ۱۲ و ۱۸ تهرانهر روز ساعت ۰۸:۳۰ تهران
   workflow_dispatch:       # اجرای دستی
 
 permissions:
